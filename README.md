@@ -34,6 +34,7 @@ RESTAURANT/
 │   ├── utils/                  # Utility classes (DatabaseHelper, SceneManager)
 │   └── views/                  # UI view classes
 ├── src/main/resources/         # Images and CSS only (no FXML files; UI is built in code)
+├── Database/                   # Local SQLite database (restaurant.db)
 └── pom.xml                     # Maven configuration
 ```
 
