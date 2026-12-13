@@ -14,6 +14,7 @@ The Restaurant Management System is a modular application focusing on role-based
 - **Analytics Dashboard**: Comprehensive financial reports and sales statistics.
 - **Inventory Management**: Track and manage stock levels in real-time.
 - **Modern UX**: Premium UI with animations and custom CSS.
+- **Table Reservations**: Book a table in advance, then confirm or cancel the booking from the Reservations screen.
 
 ## 🛠️ Technology Stack
 
@@ -37,6 +38,14 @@ RESTAURANT/
 ├── Database/                   # Local SQLite database (restaurant.db)
 └── pom.xml                     # Maven configuration
 ```
+
+## Table Reservations
+
+Open **Reservations** in the sidebar to book a table.
+Enter the customer name, party size, date, and time (`HH:mm`); phone, table number, and special requests are optional.
+Use **Add Reservation** to save the booking, then select it in the table to use **Confirm Selected** or **Cancel Selected**, or **Refresh** to reload the list.
+New bookings start as `PENDING` and can become `CONFIRMED` or `CANCELLED`.
+Bookings are stored in their own `reservations` table through `ReservationService`, separate from orders.
 
 ## 📊 Diagrams
 
