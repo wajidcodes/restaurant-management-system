@@ -480,8 +480,8 @@ public class RestaurantApp extends Application {
                 setCenterView(new MenuManagementView(this).getView());
                 break;
             case RESERVATIONS:
-                // Use existing customer entry view
-                setCenterView(new CustomerEntryView(this).getView());
+                // Table reservations
+                setCenterView(new ReservationView().getView());
                 break;
             case INVENTORY:
                 // Inventory
